@@ -1,0 +1,15 @@
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\bin\Debug\net10.0\Exercicio1e2.exe
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\bin\Debug\net10.0\Exercicio1e2.deps.json
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\bin\Debug\net10.0\Exercicio1e2.runtimeconfig.json
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\bin\Debug\net10.0\Exercicio1e2.dll
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\bin\Debug\net10.0\Exercicio1e2.pdb
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.AssemblyInfoInputs.cache
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.AssemblyInfo.cs
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.sourcelink.json
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.dll
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\refint\Exercicio1e2.dll
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.pdb
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\Exercicio1e2.genruntimeconfig.cache
+C:\Users\Ricardo\Desktop\Atividade 3\Exercicio1e2\obj\Debug\net10.0\ref\Exercicio1e2.dll
